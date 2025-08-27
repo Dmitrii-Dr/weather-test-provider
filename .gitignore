@@ -1,0 +1,37 @@
+# Maven target directory
+/target/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA files
+*.iml
+.idea/
+out/
+
+# VS Code files
+.vscode/
+
+# Mac OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Build output
+build/
+
+# Dependency directories
+node_modules/
+
+# Java files
+*.class
+
+# Environment files
+.env
+
+# Others
+*.swp
+*.swo
